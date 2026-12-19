@@ -1,0 +1,11 @@
+<resources>
+    <!-- Bulbul palette: matte black, deep emerald, crisp white, and a gold hairline. -->
+    <color name="bulbul_black">#0B0F0E</color>
+    <color name="bulbul_surface">#141A18</color>
+    <color name="bulbul_emerald">#10B981</color>
+    <color name="bulbul_emerald_deep">#047857</color>
+    <color name="bulbul_white">#FFFFFF</color>
+    <color name="bulbul_gold">#D4AF37</color>
+    <!-- Kept under the original name so existing style references still resolve. -->
+    <color name="joyride_blue">#10B981</color>
+</resources>
